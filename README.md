@@ -18,6 +18,15 @@ Plumbing services, emergency contact, service areas, and a quick-quote interface
 
 ## Technology
 
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript"> &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS"> &nbsp;
+<img src="https://cdn.simpleicons.org/framer/E6EDF3" width="36" height="36" alt="Framer Motion" title="Framer Motion"> &nbsp;
+<img src="https://cdn.simpleicons.org/lucide/F56565" width="36" height="36" alt="Lucide" title="Lucide React">
+</p>
+
 **Next.js 14 / React 18 / TypeScript / Tailwind CSS 3 / Framer Motion / Lenis / Lucide React**
 
 Outfit fonts are served locally.
