@@ -2,7 +2,7 @@
 
 <img src="./docs/project-intro.svg" width="100%" alt="Soto Plumbing - A responsive service-business website.">
 
-Plumbing services, emergency contact, service areas, and a quick-quote interface in a single-page experience.
+A modern digital presence for residential and commercial plumbing, bringing services, local coverage, and direct business contact together.
 
 </div>
 
@@ -14,7 +14,7 @@ Plumbing services, emergency contact, service areas, and a quick-quote interface
 - Company overview, approach, testimonials, and frequently asked questions.
 - Service-area and business-hours sections.
 - Responsive navigation, light/dark theme, and image lightbox.
-- Animated sections, smooth scrolling, and a quick-quote modal.
+- Animated sections and smooth scrolling throughout the page.
 
 ## Technology
 
@@ -29,28 +29,33 @@ Plumbing services, emergency contact, service areas, and a quick-quote interface
 
 **Next.js 14 / React 18 / TypeScript / Tailwind CSS 3 / Framer Motion / Lenis / Lucide React**
 
-Outfit fonts are served locally.
+**Typography:** Outfit.
 
-## Local Development
+## Plumbing Services
 
-```sh
-npm ci --ignore-scripts
-npm run dev
-```
+The website helps homeowners and businesses explore Soto Plumbing's services, understand common plumbing solutions, and find the right contact route.
 
-Open http://localhost:3000.
+<table width="100%">
+<thead><tr><th align="left" width="300">Service</th><th align="left" width="1000">What visitors can explore</th></tr></thead>
+<tbody>
+<tr><td><strong>Water Heater Systems</strong></td><td>Repair and installation services for tankless and traditional water heaters.</td></tr>
+<tr><td><strong>Leak &amp; Pipe Repair</strong></td><td>Leak detection, pipe repair, and replacement options.</td></tr>
+<tr><td><strong>Drain Cleaning</strong></td><td>Drain cleaning, jetting, and inspection services.</td></tr>
+<tr><td><strong>Commercial Plumbing</strong></td><td>Plumbing services and maintenance for businesses and facilities.</td></tr>
+<tr><td><strong>Water Filtration</strong></td><td>Whole-house filtration and water-conditioning options.</td></tr>
+</tbody>
+</table>
 
-```sh
-npm run build
-npm start
-```
+## Designed for a Clear Customer Journey
 
-## Quote Interface
+Visitors can browse services, learn about the company, review customer testimonials, check local coverage and business hours, and reach the business by phone or email.
 
-The quote form is a frontend demonstration. Its confirmation state does not send a request to a backend or dispatch service. Phone and email links provide the business contact routes.
+Service information and contact links are presented throughout the page so visitors can find their next step without searching through multiple screens.
 
-## Source Scope
+## Visual Experience
 
-This repository contains frontend source and its public assets. Local environment files, dependencies, build output, and unreviewed initialization scripts are excluded.
+A charcoal and orange palette gives the website a consistent identity, supported by Outfit typography, service imagery, and clear section layouts. Responsive navigation, light/dark styling, subtle motion, and an image lightbox carry the experience across desktop and mobile.
 
-Branding and source belong to their respective owners. No reuse license is granted by this repository.
+---
+
+<p align="center"><strong>Soto Plumbing</strong><br>Residential and commercial plumbing services.</p>
