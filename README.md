@@ -1,6 +1,6 @@
 <div align="center">
 
-# Soto Plumbing
+<img src="./public/img/logo-removebg-preview.png" width="260" alt="Soto Plumbing">
 
 ### A responsive service-business website.
 
