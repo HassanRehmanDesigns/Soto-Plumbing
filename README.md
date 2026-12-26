@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./public/img/logo-removebg-preview.png" width="260" alt="Soto Plumbing">
-
-### A responsive service-business website.
+<img src="./docs/project-intro.svg" width="100%" alt="Soto Plumbing - A responsive service-business website.">
 
 Plumbing services, emergency contact, service areas, and a quick-quote interface in a single-page experience.
 
